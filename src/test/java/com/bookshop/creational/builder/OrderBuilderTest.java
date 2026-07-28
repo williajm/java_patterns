@@ -10,7 +10,7 @@ import java.math.BigDecimal;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("Builder — assembling an Order readably, with validation in one place")
+@DisplayName("Builder -- assembling an Order readably, with validation in one place")
 class OrderBuilderTest {
 
     private final Customer alice = new Customer("c-1", "Alice", "alice@example.com", 3);
@@ -38,7 +38,7 @@ class OrderBuilderTest {
     }
 
     @Test
-    @DisplayName("optional fields can simply be omitted — no telescoping overloads needed")
+    @DisplayName("optional fields can simply be omitted -- no telescoping overloads needed")
     void omittedOptionalsGetSafeDefaults() {
         Order order = Order.forCustomer(alice).add(refactoring).build();
 
@@ -48,7 +48,7 @@ class OrderBuilderTest {
     }
 
     @Test
-    @DisplayName("build() is the single validation point — invalid orders never exist")
+    @DisplayName("build() is the single validation point -- invalid orders never exist")
     void rejectsEmptyOrder() {
         Order.Builder builder = Order.forCustomer(alice);
 
@@ -56,7 +56,7 @@ class OrderBuilderTest {
     }
 
     @Test
-    @DisplayName("the built order is immutable — its book list cannot be modified")
+    @DisplayName("the built order is immutable -- its book list cannot be modified")
     void builtOrderIsImmutable() {
         Order order = Order.forCustomer(alice).add(refactoring).build();
 

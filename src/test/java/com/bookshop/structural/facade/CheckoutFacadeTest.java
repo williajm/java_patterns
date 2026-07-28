@@ -12,7 +12,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("Facade — one checkout() call orchestrates inventory, payment and shipping")
+@DisplayName("Facade -- one checkout() call orchestrates inventory, payment and shipping")
 class CheckoutFacadeTest {
 
     private final Book book = new Book("978-0132350884", "Clean Code", "Robert C. Martin",

@@ -5,7 +5,7 @@ import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
 /**
- * Shop-wide configuration as an enum singleton — the simplest thread-safe,
+ * Shop-wide configuration as an enum singleton -- the simplest thread-safe,
  * serialization-proof way to guarantee exactly one instance (Effective Java, Item 3).
  */
 public enum ShopConfig {

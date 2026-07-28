@@ -28,11 +28,11 @@ delivery means adding one new class and registering it.
 
 ## Benefits
 
-- **New behaviour without touching tested code** — the risk of a new shipping option is confined
+- **New behaviour without touching tested code** -- the risk of a new shipping option is confined
   to the new class.
-- **Deployment-time flexibility** — which rates are on offer is decided where the list is
+- **Deployment-time flexibility** -- which rates are on offer is decided where the list is
   assembled, not hard-coded in logic.
-- **Scales with the business** — ten more shipping deals is ten small classes, not a 200-line
+- **Scales with the business** -- ten more shipping deals is ten small classes, not a 200-line
   switch.
 
 ## Relationship to Strategy

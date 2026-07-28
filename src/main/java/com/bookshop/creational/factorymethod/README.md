@@ -4,7 +4,7 @@
 
 Checkout has to charge customers via card, PayPal, or gift card. If checkout code does
 `new CardProcessor()` / `new PayPalProcessor()` directly, every place that takes a payment knows
-about every concrete class — and adding a payment method means hunting down all of them.
+about every concrete class -- and adding a payment method means hunting down all of them.
 
 ## The pattern
 
@@ -16,17 +16,17 @@ PaymentProcessor processor = PaymentProcessors.forMethod(PaymentMethod.PAYPAL);
 PaymentReceipt receipt = processor.process(total);
 ```
 
-The concrete classes are `private` nested types — clients *cannot* couple to them even if they try.
+The concrete classes are `private` nested types -- clients *cannot* couple to them even if they try.
 This is the shape the pattern almost always takes in modern Java: a static factory method returning
 an interface. (The GoF "subclass overrides the creator" variant survives mostly inside frameworks.)
 
 ## Benefits
 
-- **Decoupling** — checkout depends only on the `PaymentProcessor` interface; concrete classes can
+- **Decoupling** -- checkout depends only on the `PaymentProcessor` interface; concrete classes can
   be renamed, replaced, or rewritten freely.
-- **One place to change** — supporting a new payment method touches the factory and nothing else;
+- **One place to change** -- supporting a new payment method touches the factory and nothing else;
   the exhaustive `switch` over the enum makes the compiler flag any case you forget.
-- **Hidden implementation choice** — the factory may return a new instance, a cached one, or a
+- **Hidden implementation choice** -- the factory may return a new instance, a cached one, or a
   subtype; callers can't tell and don't care.
 
 ## Seen in the wild

@@ -8,7 +8,7 @@ import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("Singleton — one shared ShopConfig via the enum idiom")
+@DisplayName("Singleton -- one shared ShopConfig via the enum idiom")
 class ShopConfigTest {
 
     @AfterEach

@@ -2,7 +2,7 @@ package com.bookshop.structural.decorator;
 
 import java.math.BigDecimal;
 
-/** Adds express handling to any order — decorated or not. */
+/** Adds express handling to any order -- decorated or not. */
 public class ExpressHandling extends OrderExtra {
 
     public ExpressHandling(PricedOrder wrapped) {

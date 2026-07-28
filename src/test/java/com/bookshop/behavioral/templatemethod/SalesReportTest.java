@@ -9,7 +9,7 @@ import java.util.List;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("Template Method — one report skeleton, many output formats")
+@DisplayName("Template Method -- one report skeleton, many output formats")
 class SalesReportTest {
 
     private final List<Book> sales = List.of(

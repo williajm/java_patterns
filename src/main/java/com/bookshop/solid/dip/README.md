@@ -21,20 +21,20 @@ replaceable.
 
 ## The fix
 
-[`OrderService`](OrderService.java) depends on two abstractions it owns —
-[`PaymentGateway`](PaymentGateway.java) and [`OrderRepository`](OrderRepository.java) — and
+[`OrderService`](OrderService.java) depends on two abstractions it owns --
+[`PaymentGateway`](PaymentGateway.java) and [`OrderRepository`](OrderRepository.java) -- and
 receives implementations through its constructor. Concrete details like
 [`InMemoryOrderRepository`](InMemoryOrderRepository.java) implement the interfaces at the edge.
-This inversion is exactly what a DI container (Spring) automates — but the principle is just
+This inversion is exactly what a DI container (Spring) automates -- but the principle is just
 constructors and interfaces, no framework required.
 
 ## Benefits
 
-- **Testable business logic** — the test injects a fake gateway; no credentials, no database, no
+- **Testable business logic** -- the test injects a fake gateway; no credentials, no database, no
   mocking framework even.
-- **Swappable infrastructure** — changing payment provider or database is a new adapter class,
+- **Swappable infrastructure** -- changing payment provider or database is a new adapter class,
   with zero edits to the service.
-- **Dependencies point at stability** — infrastructure churns; the order-placing policy and its
+- **Dependencies point at stability** -- infrastructure churns; the order-placing policy and its
   interfaces stay put.
 
 ## Example test

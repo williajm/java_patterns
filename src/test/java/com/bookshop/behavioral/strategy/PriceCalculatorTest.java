@@ -9,7 +9,7 @@ import java.util.List;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("Strategy — swapping pricing rules without touching the calculator")
+@DisplayName("Strategy -- swapping pricing rules without touching the calculator")
 class PriceCalculatorTest {
 
     private final List<Book> basket = List.of(
@@ -41,7 +41,7 @@ class PriceCalculatorTest {
     }
 
     @Test
-    @DisplayName("a one-off promotion is just a lambda — no new class ceremony")
+    @DisplayName("a one-off promotion is just a lambda -- no new class ceremony")
     void oneOffStrategyAsLambda() {
         DiscountStrategy flatFiver = (subtotal, customer) -> new BigDecimal("5.00");
 

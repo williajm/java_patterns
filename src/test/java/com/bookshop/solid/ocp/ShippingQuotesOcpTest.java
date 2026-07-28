@@ -8,7 +8,7 @@ import java.util.Map;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("OCP — new shipping options are added, never edited in")
+@DisplayName("OCP -- new shipping options are added, never edited in")
 class ShippingQuotesOcpTest {
 
     @Test

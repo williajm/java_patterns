@@ -9,7 +9,7 @@ import java.util.Objects;
 import java.util.Optional;
 
 /**
- * A customer order with two required fields and several optional ones — the classic
+ * A customer order with two required fields and several optional ones -- the classic
  * situation where telescoping constructors become unreadable and a builder shines.
  */
 public final class Order {

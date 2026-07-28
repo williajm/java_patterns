@@ -4,7 +4,7 @@ import java.math.BigDecimal;
 import java.util.Objects;
 
 /**
- * A book in the shop's catalogue. Immutable — shared safely across all pattern examples.
+ * A book in the shop's catalogue. Immutable -- shared safely across all pattern examples.
  */
 public record Book(String isbn, String title, String author, BigDecimal price) {
 

@@ -6,8 +6,8 @@ import java.math.BigDecimal;
 import java.util.List;
 
 /**
- * The facade: one call that runs the whole checkout — stock check, reservation,
- * payment, delivery — in the right order. Callers never touch the subsystems.
+ * The facade: one call that runs the whole checkout -- stock check, reservation,
+ * payment, delivery -- in the right order. Callers never touch the subsystems.
  */
 public class CheckoutFacade {
 

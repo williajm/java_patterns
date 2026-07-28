@@ -8,14 +8,14 @@ import java.util.Optional;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("Proxy — a caching stand-in for the slow remote catalog")
+@DisplayName("Proxy -- a caching stand-in for the slow remote catalog")
 class CachingCatalogProxyTest {
 
     private final RemoteBookCatalog remote = new RemoteBookCatalog();
     private final BookCatalog catalog = new CachingCatalogProxy(remote);
 
     @Test
-    @DisplayName("repeat lookups are served from cache — one remote round-trip, not three")
+    @DisplayName("repeat lookups are served from cache -- one remote round-trip, not three")
     void cachesRepeatLookups() {
         catalog.findByIsbn("978-0134685991");
         catalog.findByIsbn("978-0134685991");
@@ -26,7 +26,7 @@ class CachingCatalogProxyTest {
     }
 
     @Test
-    @DisplayName("misses are cached too — an unknown ISBN is only asked about once")
+    @DisplayName("misses are cached too -- an unknown ISBN is only asked about once")
     void cachesMisses() {
         assertTrue(catalog.findByIsbn("no-such-isbn").isEmpty());
         assertTrue(catalog.findByIsbn("no-such-isbn").isEmpty());
@@ -35,7 +35,7 @@ class CachingCatalogProxyTest {
     }
 
     @Test
-    @DisplayName("proxy and real catalog are interchangeable — clients hold the same interface")
+    @DisplayName("proxy and real catalog are interchangeable -- clients hold the same interface")
     void proxyIsTransparent() {
         BookCatalog direct = remote;
         BookCatalog proxied = catalog;

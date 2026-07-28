@@ -4,7 +4,7 @@ import com.bookshop.domain.Book;
 import com.bookshop.domain.Customer;
 
 /**
- * The Saturday student only works the till — and with role-sized interfaces,
+ * The Saturday student only works the till -- and with role-sized interfaces,
  * that is the only method they are asked to implement. No stubs, no throws.
  */
 public class WeekendTemp implements Bookseller {

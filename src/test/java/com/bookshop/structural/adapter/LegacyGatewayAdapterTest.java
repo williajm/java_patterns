@@ -9,7 +9,7 @@ import java.math.BigDecimal;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("Adapter — checkout talks pounds and domain objects, the legacy gateway never leaks")
+@DisplayName("Adapter -- checkout talks pounds and domain objects, the legacy gateway never leaks")
 class LegacyGatewayAdapterTest {
 
     private final CardPayments payments = new LegacyGatewayAdapter(new LegacyPaymentGateway());

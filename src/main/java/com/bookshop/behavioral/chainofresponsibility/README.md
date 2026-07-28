@@ -4,7 +4,7 @@
 
 Before the shop accepts an order it must pass a series of checks: is everything in stock? is there
 a shipping address? does it look fraudulent? A single `validateOrder` method holding all the rules
-becomes a wall of `if`s where the rules can't be reordered, reused, or tested independently — and
+becomes a wall of `if`s where the rules can't be reordered, reused, or tested independently -- and
 every new rule means editing (and re-risking) the same method.
 
 ## The pattern
@@ -23,11 +23,11 @@ This is the servlet-filter / middleware shape: the pipeline is *configuration*, 
 
 ## Benefits
 
-- **Steps are independent** — each check is a small class with one job, tested on its own.
-- **The pipeline is data** — add, remove, or reorder checks by editing the list, not the logic.
-- **Short-circuiting for free** — a rejection stops the chain; later (possibly expensive) checks
+- **Steps are independent** -- each check is a small class with one job, tested on its own.
+- **The pipeline is data** -- add, remove, or reorder checks by editing the list, not the logic.
+- **Short-circuiting for free** -- a rejection stops the chain; later (possibly expensive) checks
   never run.
-- **Separation of *what checks exist* from *which run*** — different channels (web, phone, trade)
+- **Separation of *what checks exist* from *which run*** -- different channels (web, phone, trade)
   can assemble different chains from the same parts.
 
 ## Seen in the wild

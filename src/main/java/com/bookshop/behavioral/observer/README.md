@@ -5,7 +5,7 @@
 When a sold-out book is restocked, several things should happen: waitlisted customers get an email,
 the storefront's "notify me" subscribers get a text, the sales dashboard updates. If `Inventory`
 calls the email service, the SMS service, and the dashboard directly, the stock system depends on
-every notification channel — and grows a new dependency each time marketing adds one.
+every notification channel -- and grows a new dependency each time marketing adds one.
 
 ## The pattern
 
@@ -20,11 +20,11 @@ inventory.restock(book);  // every subscriber is notified
 
 ## Benefits
 
-- **Loose coupling** — the subject knows the listener *interface* only; notification channels come
+- **Loose coupling** -- the subject knows the listener *interface* only; notification channels come
   and go without touching inventory code.
-- **Open-ended reactions** — new behaviour (push notifications, analytics) is a new subscriber, not
+- **Open-ended reactions** -- new behaviour (push notifications, analytics) is a new subscriber, not
   a change to the event source.
-- **Dynamic at runtime** — subscribe and unsubscribe as customers opt in and out.
+- **Dynamic at runtime** -- subscribe and unsubscribe as customers opt in and out.
 
 ## A note on modern practice
 

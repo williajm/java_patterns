@@ -8,7 +8,7 @@ import java.math.BigDecimal;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("ISP — role-sized interfaces mean nobody stubs methods they don't have")
+@DisplayName("ISP -- role-sized interfaces mean nobody stubs methods they don't have")
 class StaffRolesIspTest {
 
     private final Book book = new Book("978-0132350884", "Clean Code", "Robert C. Martin",
@@ -16,7 +16,7 @@ class StaffRolesIspTest {
     private final Customer alice = new Customer("c-1", "Alice", "alice@example.com", 2);
 
     @Test
-    @DisplayName("the till depends on Bookseller only — any seller works, temp or manager")
+    @DisplayName("the till depends on Bookseller only -- any seller works, temp or manager")
     void tillNeedsOnlyTheBooksellerRole() {
         Bookseller saturdayTill = new WeekendTemp();
         Bookseller weekdayTill = new ShopManager();

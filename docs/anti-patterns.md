@@ -1,10 +1,10 @@
 # Anti-patterns
 
-The failure modes you'll actually meet. These are shown as snippets only — deliberately bad code
+The failure modes you'll actually meet. These are shown as snippets only -- deliberately bad code
 doesn't belong in `src/` where it might get copied. Each entry links to the counter-example
 elsewhere in this repo.
 
-None of these start as sabotage. Each one is a *reasonable shortcut taken one time too many* —
+None of these start as sabotage. Each one is a *reasonable shortcut taken one time too many* --
 which is why they're worth naming: you recognise the slide while it's still cheap to stop.
 
 ## 1. God Class (the Blob)
@@ -20,7 +20,7 @@ class BookshopManager {
 **How it happens:** every new feature is "just one more method" on the class that already has the
 data. **The damage:** every change risks everything else; nobody can test (or safely delete)
 anything; merge conflicts concentrate in one file. **The counter:** one reason to change per class
-— [SRP](../src/main/java/com/bookshop/solid/srp/README.md) — and a
+-- [SRP](../src/main/java/com/bookshop/solid/srp/README.md) -- and a
 [Facade](../src/main/java/com/bookshop/structural/facade/README.md) when callers genuinely want
 one entry point over many small parts.
 
@@ -32,10 +32,10 @@ if (status == 3) { refund(order); }                                  // 3 means.
 ```
 
 **How it happens:** the value was obvious to whoever typed it, that afternoon. **The damage:** the
-business rule is unfindable and unsearchable; when "free shipping over £25" becomes £30, some of
+business rule is unfindable and unsearchable; when "free shipping over GBP 25" becomes GBP 30, some of
 the 25.00s get updated (see [copy-paste programming](#3-copy-paste-programming)); `status == 3`
 invites off-by-one bugs no compiler can catch. **The counter:** named constants
-(`FREE_SHIPPING_THRESHOLD`) and enums —
+(`FREE_SHIPPING_THRESHOLD`) and enums --
 [`PaymentMethod`](../src/main/java/com/bookshop/creational/factorymethod/PaymentMethod.java) makes
 invalid payment types unrepresentable, and the compiler checks every `switch` over it.
 
@@ -47,10 +47,10 @@ class SupplierInvoice { ... net.multiply(new BigDecimal("1.20")) ... }
 class RefundNote     { ... net.multiply(new BigDecimal("1.175")) ... } // missed in the update
 ```
 
-**How it happens:** copying working code *feels* safe — it worked over there. **The damage:** one
+**How it happens:** copying working code *feels* safe -- it worked over there. **The damage:** one
 piece of knowledge now lives in several places and they drift; every copy must be found for every
 change, and the one you miss is a silent bug. **The counter:**
-[DRY](../src/main/java/com/bookshop/dry/README.md) — one authoritative home per piece of
+[DRY](../src/main/java/com/bookshop/dry/README.md) -- one authoritative home per piece of
 knowledge. (And note DRY's own overuse warning there: deduplicate knowledge, not coincidence.)
 
 ## 4. Global mutable state (Singleton abuse)
@@ -79,9 +79,9 @@ public class AbstractBookFactoryStrategyProviderImpl
         implements BookFactoryStrategyProvider {   // it returns... a Book. That's all it does.
 ```
 
-**How it happens:** patterns get learned, then get *looked for* — every problem starts resembling
+**How it happens:** patterns get learned, then get *looked for* -- every problem starts resembling
 the new hammer. This is the anti-pattern of this very repo's subject matter. **The damage:** five
 files and three indirections where a constructor call belonged; readers must unwind ceremony to
 find two lines of logic; the codebase optimises for imagined futures over the present. **The
 counter:** every pattern here opens with *the problem it solves*. No matching problem, no pattern
-— the full argument is on [Use with judgement](use-with-judgement.md).
+-- the full argument is on [Use with judgement](use-with-judgement.md).
