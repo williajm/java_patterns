@@ -37,6 +37,12 @@ be enforced -- which is why frameworks are full of it.
 (`doGet`/`doPost` hooks inside a fixed `service` flow), JUnit's lifecycle around your `@Test`
 methods, Spring's `AbstractApplicationContext.refresh()`.
 
+## Implementation
+
+- [`SalesReport`](SalesReport.java) -- the abstract base with the `final` skeleton.
+- [`CsvSalesReport`](CsvSalesReport.java), [`HtmlSalesReport`](HtmlSalesReport.java) -- the formats
+  filling in the hooks.
+
 ## Example test
 
 [`SalesReportTest`](../../../../../../test/java/com/bookshop/behavioral/templatemethod/SalesReportTest.java)

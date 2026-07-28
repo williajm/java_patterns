@@ -32,6 +32,14 @@ PaymentResult result = payments.charge(alice, new BigDecimal("19.99")); // pound
 `InputStreamReader` (adapts `InputStream` -> `Reader`), `Arrays.asList()` (array -> `List`),
 `Collections.enumeration()`, Spring MVC's `HandlerAdapter`.
 
+## Implementation
+
+- [`CardPayments`](CardPayments.java) -- the clean interface checkout is written against.
+- [`LegacyPaymentGateway`](LegacyPaymentGateway.java) -- the frozen third-party API with pence and
+  status codes.
+- [`LegacyGatewayAdapter`](LegacyGatewayAdapter.java) -- the adapter translating between them.
+- [`PaymentResult`](PaymentResult.java) -- the meaningful result type.
+
 ## Example test
 
 [`LegacyGatewayAdapterTest`](../../../../../../test/java/com/bookshop/structural/adapter/LegacyGatewayAdapterTest.java)

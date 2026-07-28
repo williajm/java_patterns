@@ -38,6 +38,10 @@ Order order = Order.forCustomer(alice)
 `StringBuilder`, `java.net.http.HttpRequest.newBuilder()`, `Stream.builder()`, Lombok's
 `@Builder`, protobuf message builders.
 
+## Implementation
+
+[`Order`](Order.java) -- the immutable product, with its fluent `Builder` as a nested class.
+
 ## Example test
 
 [`OrderBuilderTest`](../../../../../../test/java/com/bookshop/creational/builder/OrderBuilderTest.java)

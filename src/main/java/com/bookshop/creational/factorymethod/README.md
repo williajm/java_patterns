@@ -34,6 +34,14 @@ an interface. (The GoF "subclass overrides the creator" variant survives mostly 
 `List.of()`, `Optional.of()`, `Files.newBufferedReader()`, JDBC's `DriverManager.getConnection()`,
 `Executors.newFixedThreadPool()`, Spring's `FactoryBean`.
 
+## Implementation
+
+- [`PaymentProcessors`](PaymentProcessors.java) -- the factory; the concrete processors are its
+  `private` nested classes.
+- [`PaymentProcessor`](PaymentProcessor.java) -- the interface callers depend on.
+- [`PaymentMethod`](PaymentMethod.java) -- the enum naming what callers can ask for.
+- [`PaymentReceipt`](PaymentReceipt.java) -- the result type.
+
 ## Example test
 
 [`PaymentProcessorsTest`](../../../../../../test/java/com/bookshop/creational/factorymethod/PaymentProcessorsTest.java)

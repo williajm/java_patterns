@@ -38,6 +38,10 @@ loggers, driver registries.
 `Runtime.getRuntime()`, `Desktop.getDesktop()`, SLF4J `LoggerFactory`'s internal state, Spring's
 default bean scope (conceptually).
 
+## Implementation
+
+[`ShopConfig`](ShopConfig.java) -- the enum-idiom singleton.
+
 ## Example test
 
 [`ShopConfigTest`](../../../../../../test/java/com/bookshop/creational/singleton/ShopConfigTest.java)

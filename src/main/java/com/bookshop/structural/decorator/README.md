@@ -36,6 +36,14 @@ This is exactly how `java.io` works:
 `java.io` streams (`BufferedReader`, `GZIPInputStream`...), `Collections.unmodifiableList()`,
 `Executors.privilegedCallable()`, Spring's `BeanPostProcessor`-driven wrappers.
 
+## Implementation
+
+- [`PricedOrder`](PricedOrder.java) -- the interface every layer shares.
+- [`BasicOrder`](BasicOrder.java) -- the plain order being wrapped.
+- [`OrderExtra`](OrderExtra.java) -- the abstract decorator holding the wrapped order.
+- [`GiftWrap`](GiftWrap.java), [`ExpressHandling`](ExpressHandling.java),
+  [`GreetingCard`](GreetingCard.java) -- the concrete extras.
+
 ## Example test
 
 [`OrderExtrasTest`](../../../../../../test/java/com/bookshop/structural/decorator/OrderExtrasTest.java)

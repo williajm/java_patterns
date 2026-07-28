@@ -33,6 +33,12 @@ how the pattern usually appears in modern Java (`Comparator` being the canonical
 `Comparator` (sorting strategy), `ThreadFactory`, Spring Security's `PasswordEncoder`, Jackson's
 `PropertyNamingStrategy`.
 
+## Implementation
+
+- [`DiscountStrategy`](DiscountStrategy.java) -- the strategy interface, a `@FunctionalInterface`.
+- [`Discounts`](Discounts.java) -- the ready-made pricing rules.
+- [`PriceCalculator`](PriceCalculator.java) -- the context configured with a rule.
+
 ## Example test
 
 [`PriceCalculatorTest`](../../../../../../test/java/com/bookshop/behavioral/strategy/PriceCalculatorTest.java)

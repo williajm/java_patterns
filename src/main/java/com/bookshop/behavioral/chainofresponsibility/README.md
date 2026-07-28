@@ -35,6 +35,14 @@ This is the servlet-filter / middleware shape: the pipeline is *configuration*, 
 Servlet `Filter` chains, Spring Security's filter chain, Spring MVC interceptors, Netty's
 `ChannelPipeline`, logging frameworks passing events up the logger hierarchy.
 
+## Implementation
+
+- [`OrderCheck`](OrderCheck.java) -- the handler interface, including the chain assembly.
+- [`StockCheck`](StockCheck.java), [`AddressCheck`](AddressCheck.java),
+  [`FraudCheck`](FraudCheck.java) -- the concrete checks.
+- [`OrderRequest`](OrderRequest.java), [`ValidationResult`](ValidationResult.java) -- the request
+  and result types.
+
 ## Example test
 
 [`OrderValidationChainTest`](../../../../../../test/java/com/bookshop/behavioral/chainofresponsibility/OrderValidationChainTest.java)
