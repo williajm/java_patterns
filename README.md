@@ -1,5 +1,7 @@
 # Java Design Patterns — Bookshop Examples
 
+📖 **Read this as a website:** https://williajm.github.io/java_patterns/
+
 Mainstream design patterns you'll actually meet in real Java codebases, each demonstrated with a
 small, self-contained **bookshop** example. No academic filler: only patterns that working Java
 developers both *encounter constantly* (in the JDK, Spring, and friends) and *hand-write* in
@@ -28,6 +30,20 @@ Every pattern has:
 | Behavioral | [Observer](src/main/java/com/bookshop/behavioral/observer/README.md) | Email/SMS/dashboard reactions to restocks | Event source is decoupled from its ever-growing list of reactions |
 | Behavioral | [Template Method](src/main/java/com/bookshop/behavioral/templatemethod/README.md) | One sales-report skeleton, CSV and HTML variants | The algorithm exists once; formats can't drift apart |
 | Behavioral | [Chain of Responsibility](src/main/java/com/bookshop/behavioral/chainofresponsibility/README.md) | Order validation pipeline: stock → address → fraud | Checks are independent components; the pipeline is just a list |
+
+## The SOLID principles
+
+The same bookshop, applied to design principles rather than patterns. Each package shows the
+*good* design in code and the violation as a snippet in its README, with tests demonstrating the
+payoff.
+
+| Principle | Bookshop example | Key benefit |
+|---|---|---|
+| [Single Responsibility](src/main/java/com/bookshop/solid/srp/README.md) | Receipt totals, printing and storage as three classes | A receipt redesign can't break the maths |
+| [Open/Closed](src/main/java/com/bookshop/solid/ocp/README.md) | New shipping rates plug in; the quote calculator is never edited | New behaviour without re-risking tested code |
+| [Liskov Substitution](src/main/java/com/bookshop/solid/lsp/README.md) | A free sample chapter is *not* a `Purchasable`, so it can't reach the till | Contract violations become compile errors, not incidents |
+| [Interface Segregation](src/main/java/com/bookshop/solid/isp/README.md) | `Bookseller`/`StockManager`/`Accountant` roles instead of one fat staff interface | No stubbed methods; till code can't call accounting |
+| [Dependency Inversion](src/main/java/com/bookshop/solid/dip/README.md) | `OrderService` depends on gateway/repository interfaces, details injected | Business logic tested with fakes; infrastructure swappable |
 
 ## Running
 
