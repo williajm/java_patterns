@@ -31,7 +31,7 @@ Every pattern has:
 | Behavioral | [Template Method](src/main/java/com/bookshop/behavioral/templatemethod/README.md) | One sales-report skeleton, CSV and HTML variants | The algorithm exists once; formats can't drift apart |
 | Behavioral | [Chain of Responsibility](src/main/java/com/bookshop/behavioral/chainofresponsibility/README.md) | Order validation pipeline: stock → address → fraud | Checks are independent components; the pipeline is just a list |
 
-## The SOLID principles
+## Principles: SOLID + DRY
 
 The same bookshop, applied to design principles rather than patterns. Each package shows the
 *good* design in code and the violation as a snippet in its README, with tests demonstrating the
@@ -44,6 +44,18 @@ payoff.
 | [Liskov Substitution](src/main/java/com/bookshop/solid/lsp/README.md) | A free sample chapter is *not* a `Purchasable`, so it can't reach the till | Contract violations become compile errors, not incidents |
 | [Interface Segregation](src/main/java/com/bookshop/solid/isp/README.md) | `Bookseller`/`StockManager`/`Accountant` roles instead of one fat staff interface | No stubbed methods; till code can't call accounting |
 | [Dependency Inversion](src/main/java/com/bookshop/solid/dip/README.md) | `OrderService` depends on gateway/repository interfaces, details injected | Business logic tested with fakes; infrastructure swappable |
+| [DRY](src/main/java/com/bookshop/dry/README.md) | One authoritative `Vat` class; receipt and invoice cannot disagree | A rule change is one edit; no silently-drifting copies |
+
+## Anti-patterns, and using all this with judgement
+
+Two docs that keep the rest of the repo honest:
+
+- **[Anti-patterns](docs/anti-patterns.md)** — the five failure modes you'll actually meet (God
+  Class, magic numbers, copy-paste, global mutable state, Golden Hammer), each with its
+  counter-example in this repo.
+- **[Use with judgement](docs/use-with-judgement.md)** — none of these are rigid rules. Every
+  pattern and principle here has a cost as well as a benefit, overuse is its own anti-pattern, and
+  the page gives concrete signals for both over- and under-engineering.
 
 ## Running
 
@@ -68,4 +80,6 @@ Half the Gang of Four catalogue rarely appears in modern application code. Exclu
   "patterns you'll actually use" list.
 
 If you're deciding whether to use a pattern at all: the tests here show the *problem* each pattern
-earns its keep on. No matching problem, no pattern — the simplest code that works wins.
+earns its keep on. No matching problem, no pattern — the simplest code that works wins. The full
+argument, including the signals of over- and under-engineering, is in
+[Use with judgement](docs/use-with-judgement.md).
