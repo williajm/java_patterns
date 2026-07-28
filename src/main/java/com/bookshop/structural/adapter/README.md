@@ -20,16 +20,16 @@ PaymentResult result = payments.charge(alice, new BigDecimal("19.99")); // pound
 
 ## Benefits
 
-- **Incompatible APIs cooperate without modifying either side** — essential when one side is
+- **Incompatible APIs cooperate without modifying either side** -- essential when one side is
   third-party or frozen.
-- **The mess is quarantined** — pence conversion and status-code decoding exist in exactly one
+- **The mess is quarantined** -- pence conversion and status-code decoding exist in exactly one
   class; the rest of the codebase speaks the domain language.
-- **Swappable integrations** — when the shop migrates to a modern provider, only a new adapter is
+- **Swappable integrations** -- when the shop migrates to a modern provider, only a new adapter is
   written; checkout code doesn't change.
 
 ## Seen in the wild
 
-`InputStreamReader` (adapts `InputStream` → `Reader`), `Arrays.asList()` (array → `List`),
+`InputStreamReader` (adapts `InputStream` -> `Reader`), `Arrays.asList()` (array -> `List`),
 `Collections.enumeration()`, Spring MVC's `HandlerAdapter`.
 
 ## Example test

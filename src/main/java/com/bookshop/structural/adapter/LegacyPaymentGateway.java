@@ -13,7 +13,7 @@ public class LegacyPaymentGateway {
 
     /**
      * @param customerReference must look like {@code "CUST/<id>"}
-     * @param amountInPence     whole pence, e.g. 1999 for £19.99
+     * @param amountInPence     whole pence, e.g. 1999 for GBP 19.99
      * @return one of the {@code STATUS_*} codes
      */
     public int makePayment(String customerReference, long amountInPence) {

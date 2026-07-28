@@ -10,7 +10,7 @@ import java.util.List;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("Observer — inventory announces restocks without knowing who is listening")
+@DisplayName("Observer -- inventory announces restocks without knowing who is listening")
 class InventoryObserverTest {
 
     private final Inventory inventory = new Inventory();
@@ -18,7 +18,7 @@ class InventoryObserverTest {
             "Gamma, Helm, Johnson, Vlissides", new BigDecimal("42.00"));
 
     @Test
-    @DisplayName("every subscriber hears about a restock — email and lambda alike")
+    @DisplayName("every subscriber hears about a restock -- email and lambda alike")
     void allSubscribersAreNotified() {
         EmailAlerts email = new EmailAlerts();
         List<String> smsLog = new ArrayList<>();

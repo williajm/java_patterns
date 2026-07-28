@@ -2,9 +2,9 @@
 
 ## The problem
 
-Orders can have optional paid extras: gift wrap, express handling, a greeting card — in any
+Orders can have optional paid extras: gift wrap, express handling, a greeting card -- in any
 combination. Modelling combinations as subclasses explodes
-(`GiftWrappedExpressOrderWithCard`… 2ⁿ classes for n extras), and baking flags into the order class
+(`GiftWrappedExpressOrderWithCard`... 2^n classes for n extras), and baking flags into the order class
 means it accretes a field and an `if` for every extra, forever.
 
 ## The pattern
@@ -24,16 +24,16 @@ This is exactly how `java.io` works:
 
 ## Benefits
 
-- **No subclass explosion** — n extras need n small classes, not 2ⁿ.
-- **Compose at runtime** — the combination is decided when the order is placed, not when the class
+- **No subclass explosion** -- n extras need n small classes, not 2^n.
+- **Compose at runtime** -- the combination is decided when the order is placed, not when the class
   hierarchy is designed.
-- **Open/closed** — a new extra ("signed bookplate") is one new class; nothing existing changes.
-- **Transparent to clients** — checkout code sees a `PricedOrder` and neither knows nor cares how
+- **Open/closed** -- a new extra ("signed bookplate") is one new class; nothing existing changes.
+- **Transparent to clients** -- checkout code sees a `PricedOrder` and neither knows nor cares how
   many layers are underneath.
 
 ## Seen in the wild
 
-`java.io` streams (`BufferedReader`, `GZIPInputStream`…), `Collections.unmodifiableList()`,
+`java.io` streams (`BufferedReader`, `GZIPInputStream`...), `Collections.unmodifiableList()`,
 `Executors.privilegedCallable()`, Spring's `BeanPostProcessor`-driven wrappers.
 
 ## Example test

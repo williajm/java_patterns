@@ -4,7 +4,7 @@ import java.math.BigDecimal;
 import java.util.List;
 
 /**
- * Relies on the {@link Purchasable} contract and nothing else — no
+ * Relies on the {@link Purchasable} contract and nothing else -- no
  * {@code instanceof} checks, no defensive try/catch around "weird" subtypes.
  */
 public final class Till {

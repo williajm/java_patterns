@@ -7,7 +7,7 @@ import java.util.List;
 
 /**
  * High-level policy: what it means to place an order. Depends only on the two
- * abstractions — it cannot name, and so cannot be coupled to, any concrete
+ * abstractions -- it cannot name, and so cannot be coupled to, any concrete
  * gateway or database.
  */
 public class OrderService {

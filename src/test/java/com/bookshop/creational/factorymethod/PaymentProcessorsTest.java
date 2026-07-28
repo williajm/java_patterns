@@ -7,10 +7,10 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 
-@DisplayName("Factory Method — checkout never touches a concrete processor class")
+@DisplayName("Factory Method -- checkout never touches a concrete processor class")
 class PaymentProcessorsTest {
 
-    @ParameterizedTest(name = "{0} → handled by the {1} provider")
+    @ParameterizedTest(name = "{0} -> handled by the {1} provider")
     @CsvSource({
             "CARD, card",
             "PAYPAL, paypal",

@@ -24,13 +24,13 @@ Order order = Order.forCustomer(alice)
 
 ## Benefits
 
-- **Readable call sites** — every value is labelled by the method that sets it; no guessing what
+- **Readable call sites** -- every value is labelled by the method that sets it; no guessing what
   the fourth `null` means.
-- **Immutability** — the built `Order` has only final fields and defensive copies; it is safe to
+- **Immutability** -- the built `Order` has only final fields and defensive copies; it is safe to
   share across threads.
-- **Single validation point** — `build()` rejects invalid combinations (an empty order) before an
+- **Single validation point** -- `build()` rejects invalid combinations (an empty order) before an
   object ever exists in a bad state.
-- **Evolvability** — adding a new optional field is one builder method; existing call sites don't
+- **Evolvability** -- adding a new optional field is one builder method; existing call sites don't
   change.
 
 ## Seen in the wild

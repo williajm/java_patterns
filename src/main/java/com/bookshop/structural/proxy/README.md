@@ -10,12 +10,12 @@ domain code with infrastructure concerns.
 ## The pattern
 
 A proxy implements the *same* `BookCatalog` interface as the real service and controls access to
-it — here by answering repeat lookups from a cache:
+it -- here by answering repeat lookups from a cache:
 
 ```java
 BookCatalog catalog = new CachingCatalogProxy(remoteCatalog);
 catalog.findByIsbn(isbn); // hits the remote service
-catalog.findByIsbn(isbn); // served from cache — no round-trip
+catalog.findByIsbn(isbn); // served from cache -- no round-trip
 ```
 
 Because proxy and subject share an interface, callers are oblivious. The same shape carries other
@@ -25,16 +25,16 @@ security checks, rate limiting, remote-call stubs.
 ## Proxy vs Decorator
 
 Structurally identical (same interface, wraps the subject); the intent differs. A decorator *adds
-behaviour the client asked for* (gift wrap changes the price). A proxy *controls access* — the
+behaviour the client asked for* (gift wrap changes the price). A proxy *controls access* -- the
 client wants the real subject's behaviour, just cheaper, later, or guarded.
 
 ## Benefits
 
-- **Cross-cutting concerns without touching callers or the real subject** — caching lives in one
+- **Cross-cutting concerns without touching callers or the real subject** -- caching lives in one
   class.
-- **Drop-in by construction** — wiring the proxy in (or out) is a one-line change at composition
+- **Drop-in by construction** -- wiring the proxy in (or out) is a one-line change at composition
   time.
-- **Foundation of the frameworks you use** — Spring AOP transactions (`@Transactional`) and
+- **Foundation of the frameworks you use** -- Spring AOP transactions (`@Transactional`) and
   Hibernate lazy loading are dynamically generated proxies.
 
 ## Seen in the wild

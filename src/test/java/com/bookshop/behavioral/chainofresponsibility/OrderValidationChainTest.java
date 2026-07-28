@@ -12,7 +12,7 @@ import java.util.Set;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("Chain of Responsibility — order checks as a configurable pipeline")
+@DisplayName("Chain of Responsibility -- order checks as a configurable pipeline")
 class OrderValidationChainTest {
 
     private final Book inStockBook = new Book("978-0132350884", "Clean Code", "Robert C. Martin",
@@ -36,7 +36,7 @@ class OrderValidationChainTest {
     }
 
     @Test
-    @DisplayName("a failing check stops the chain and names itself — later checks never run")
+    @DisplayName("a failing check stops the chain and names itself -- later checks never run")
     void rejectionShortCircuits() {
         OrderRequest request = new OrderRequest(newBob, List.of(rareBook), "");
 
@@ -47,7 +47,7 @@ class OrderValidationChainTest {
     }
 
     @Test
-    @DisplayName("the pipeline is configuration — reordering the list reorders the checks")
+    @DisplayName("the pipeline is configuration -- reordering the list reorders the checks")
     void chainOrderIsConfigurable() {
         OrderCheck addressFirst = OrderCheck.chainOf(List.of(new AddressCheck(), new FraudCheck()));
         OrderRequest request = new OrderRequest(newBob, List.of(rareBook), "");

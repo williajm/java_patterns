@@ -32,11 +32,11 @@ implements all three; [`WeekendTemp`](WeekendTemp.java) implements exactly the o
 
 ## Benefits
 
-- **No forced stubs or landmine methods** — implementing an interface means honestly providing
+- **No forced stubs or landmine methods** -- implementing an interface means honestly providing
   all of it.
-- **Least privilege** — till code that takes a `Bookseller` *cannot* call `dailyTakings()` on it.
-- **Smaller blast radius** — changing the stock interface touches stock code, not the till.
-- **Honest capabilities** — what a class implements documents what it can actually do.
+- **Least privilege** -- till code that takes a `Bookseller` *cannot* call `dailyTakings()` on it.
+- **Smaller blast radius** -- changing the stock interface touches stock code, not the till.
+- **Honest capabilities** -- what a class implements documents what it can actually do.
 
 ## Example test
 

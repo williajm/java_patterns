@@ -9,7 +9,7 @@
   <version>1.0.0-SNAPSHOT</version>
   <packaging>jar</packaging>
 
-  <name>Java Design Patterns — Bookshop Examples</name>
+  <name>Java Design Patterns -- Bookshop Examples</name>
   <description>Mainstream Java design patterns demonstrated with bookshop examples.</description>
 
   <properties>

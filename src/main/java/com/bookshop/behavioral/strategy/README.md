@@ -16,17 +16,17 @@ PriceCalculator januarySale = new PriceCalculator(Discounts.seasonalSale(20));
 PriceCalculator everyday = new PriceCalculator(Discounts.loyalty());
 ```
 
-`DiscountStrategy` is a `@FunctionalInterface`, so a one-off promotion is just a lambda — which is
+`DiscountStrategy` is a `@FunctionalInterface`, so a one-off promotion is just a lambda -- which is
 how the pattern usually appears in modern Java (`Comparator` being the canonical example).
 
 ## Benefits
 
-- **Swap algorithms at runtime** — the active promotion is data/configuration, not code structure.
-- **Each rule tested in isolation** — a strategy is a tiny pure function; no combinatorial
+- **Swap algorithms at runtime** -- the active promotion is data/configuration, not code structure.
+- **Each rule tested in isolation** -- a strategy is a tiny pure function; no combinatorial
   calculator tests.
-- **Open/closed** — a new promotion is a new strategy; the calculator and existing strategies are
+- **Open/closed** -- a new promotion is a new strategy; the calculator and existing strategies are
   untouched.
-- **No conditional ladders** — the dispatch is polymorphism, not `if (promoType == ...)`.
+- **No conditional ladders** -- the dispatch is polymorphism, not `if (promoType == ...)`.
 
 ## Seen in the wild
 

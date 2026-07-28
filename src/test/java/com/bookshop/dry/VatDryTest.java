@@ -8,7 +8,7 @@ import java.util.List;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("DRY — one authoritative home for the VAT rule, so documents cannot disagree")
+@DisplayName("DRY -- one authoritative home for the VAT rule, so documents cannot disagree")
 class VatDryTest {
 
     @Test

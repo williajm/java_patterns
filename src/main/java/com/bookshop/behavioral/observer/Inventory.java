@@ -6,7 +6,7 @@ import java.util.concurrent.CopyOnWriteArrayList;
 
 /**
  * The subject: knows only that listeners exist, never what they do. Email, SMS,
- * dashboards — all the same to the inventory.
+ * dashboards -- all the same to the inventory.
  */
 public class Inventory {
 

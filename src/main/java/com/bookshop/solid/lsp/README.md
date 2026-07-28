@@ -15,7 +15,7 @@ class FreeSampleChapter extends Book {
 }
 ```
 
-Now every piece of code handling books — totals, receipts, recommendations — can blow up at
+Now every piece of code handling books -- totals, receipts, recommendations -- can blow up at
 runtime on a subtype it was promised would behave like a `Book`. Callers start adding
 `instanceof FreeSampleChapter` guards, which is the design admitting the inheritance was a lie.
 
@@ -24,16 +24,16 @@ runtime on a subtype it was promised would behave like a `Book`. Callers start a
 Subtyping follows *behaviour*, not field overlap. [`PrintedBook`](PrintedBook.java) and
 [`Ebook`](Ebook.java) genuinely keep the [`Purchasable`](Purchasable.java) contract, so
 [`Till.totalOf`](Till.java) works on any mix of them with no guards.
-[`FreeSampleChapter`](FreeSampleChapter.java) simply *isn't* `Purchasable` — the compiler stops it
+[`FreeSampleChapter`](FreeSampleChapter.java) simply *isn't* `Purchasable` -- the compiler stops it
 reaching the till, instead of an exception stopping the sale.
 
 ## Benefits
 
-- **Trustworthy polymorphism** — code written against the interface works for every implementation,
+- **Trustworthy polymorphism** -- code written against the interface works for every implementation,
   present and future.
-- **Errors move from runtime to compile time** — an unbuyable item in a basket is a type error,
+- **Errors move from runtime to compile time** -- an unbuyable item in a basket is a type error,
   not a production incident.
-- **No `instanceof` litter** — callers never need to know which subtype they hold.
+- **No `instanceof` litter** -- callers never need to know which subtype they hold.
 
 ## Example test
 

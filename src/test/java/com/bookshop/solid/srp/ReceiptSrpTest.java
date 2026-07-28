@@ -10,7 +10,7 @@ import java.util.List;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("SRP — totals, formatting and storage each live in their own class")
+@DisplayName("SRP -- totals, formatting and storage each live in their own class")
 class ReceiptSrpTest {
 
     private final Customer alice = new Customer("c-1", "Alice", "alice@example.com", 2);
@@ -24,7 +24,7 @@ class ReceiptSrpTest {
     }
 
     @Test
-    @DisplayName("formatting is a separate concern — it consumes a receipt, never computes one")
+    @DisplayName("formatting is a separate concern -- it consumes a receipt, never computes one")
     void printingIsSeparate() {
         String printed = new ReceiptPrinter().print(receipt);
 
@@ -33,7 +33,7 @@ class ReceiptSrpTest {
     }
 
     @Test
-    @DisplayName("storage is a separate concern — swappable without touching maths or layout")
+    @DisplayName("storage is a separate concern -- swappable without touching maths or layout")
     void storageIsSeparate() {
         ReceiptRepository repository = new ReceiptRepository();
 

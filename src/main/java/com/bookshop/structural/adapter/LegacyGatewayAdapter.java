@@ -5,7 +5,7 @@ import java.math.BigDecimal;
 
 /**
  * Translates between the shop's {@link CardPayments} interface and the legacy gateway's
- * incompatible API. All the ugly conversion lives here — and nowhere else.
+ * incompatible API. All the ugly conversion lives here -- and nowhere else.
  */
 public class LegacyGatewayAdapter implements CardPayments {
 

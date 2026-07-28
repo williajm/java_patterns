@@ -8,7 +8,7 @@ import java.util.List;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("Decorator — stacking paid extras onto an order without subclass explosion")
+@DisplayName("Decorator -- stacking paid extras onto an order without subclass explosion")
 class OrderExtrasTest {
 
     private final List<Book> books = List.of(
@@ -34,7 +34,7 @@ class OrderExtrasTest {
     }
 
     @Test
-    @DisplayName("three layers deep works the same way — clients never know how many layers exist")
+    @DisplayName("three layers deep works the same way -- clients never know how many layers exist")
     void deepStacking() {
         PricedOrder order = new GreetingCard(new GiftWrap(new ExpressHandling(new BasicOrder(books))));
 

@@ -5,7 +5,7 @@ import java.math.BigDecimal;
 
 /**
  * The strategy: one interchangeable pricing rule. A functional interface, so
- * one-off strategies can be lambdas — the modern face of this pattern.
+ * one-off strategies can be lambdas -- the modern face of this pattern.
  */
 @FunctionalInterface
 public interface DiscountStrategy {

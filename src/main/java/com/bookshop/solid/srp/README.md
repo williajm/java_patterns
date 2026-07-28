@@ -22,16 +22,16 @@ the class grows without limit.
 
 Three classes, each with exactly one reason to change:
 
-- [`Receipt`](Receipt.java) — the purchase and its total (changes with pricing rules)
-- [`ReceiptPrinter`](ReceiptPrinter.java) — formatting (changes with receipt design)
-- [`ReceiptRepository`](ReceiptRepository.java) — storage (changes with infrastructure)
+- [`Receipt`](Receipt.java) -- the purchase and its total (changes with pricing rules)
+- [`ReceiptPrinter`](ReceiptPrinter.java) -- formatting (changes with receipt design)
+- [`ReceiptRepository`](ReceiptRepository.java) -- storage (changes with infrastructure)
 
 ## Benefits
 
-- **Isolated change** — a receipt redesign cannot break the totals; a storage migration cannot
+- **Isolated change** -- a receipt redesign cannot break the totals; a storage migration cannot
   break either.
-- **Small, focused tests** — the maths is tested without touching formatting or storage.
-- **Composable** — the printer works on any receipt regardless of where it's stored.
+- **Small, focused tests** -- the maths is tested without touching formatting or storage.
+- **Composable** -- the printer works on any receipt regardless of where it's stored.
 
 ## Example test
 

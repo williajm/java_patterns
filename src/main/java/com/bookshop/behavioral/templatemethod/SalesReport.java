@@ -5,8 +5,8 @@ import java.math.BigDecimal;
 import java.util.List;
 
 /**
- * The template: {@link #generate} fixes the report's skeleton — header, one line
- * per sale, footer with the total — and is {@code final} so no subclass can break
+ * The template: {@link #generate} fixes the report's skeleton -- header, one line
+ * per sale, footer with the total -- and is {@code final} so no subclass can break
  * the sequence. Subclasses fill in only the format-specific steps.
  */
 public abstract class SalesReport {

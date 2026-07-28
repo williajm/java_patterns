@@ -10,7 +10,7 @@ import java.util.List;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-@DisplayName("DIP — business logic tested with fakes because it depends on abstractions")
+@DisplayName("DIP -- business logic tested with fakes because it depends on abstractions")
 class OrderServiceDipTest {
 
     private final Customer alice = new Customer("c-1", "Alice", "alice@example.com", 2);
@@ -18,7 +18,7 @@ class OrderServiceDipTest {
             new Book("978-0132350884", "Clean Code", "Robert C. Martin", new BigDecimal("32.50")));
 
     @Test
-    @DisplayName("the service runs against a fake gateway — no credentials, no network, no mocks")
+    @DisplayName("the service runs against a fake gateway -- no credentials, no network, no mocks")
     void serviceIsTestableWithFakes() {
         List<String> chargeLog = new ArrayList<>();
         PaymentGateway fakeGateway = (customer, amount) -> {
@@ -34,7 +34,7 @@ class OrderServiceDipTest {
     }
 
     @Test
-    @DisplayName("infrastructure is swappable — the same service works with any repository")
+    @DisplayName("infrastructure is swappable -- the same service works with any repository")
     void infrastructureIsSwappable() {
         OrderRepository repository = new InMemoryOrderRepository();
         OrderService service = new OrderService((customer, amount) -> "ref", repository);

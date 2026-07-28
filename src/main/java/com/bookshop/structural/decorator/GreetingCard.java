@@ -2,7 +2,7 @@ package com.bookshop.structural.decorator;
 
 import java.math.BigDecimal;
 
-/** Adds a greeting card to any order — decorated or not. */
+/** Adds a greeting card to any order -- decorated or not. */
 public class GreetingCard extends OrderExtra {
 
     public GreetingCard(PricedOrder wrapped) {
