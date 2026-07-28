@@ -36,6 +36,12 @@ services it becomes messaging (Kafka, SQS). Same pattern, bigger arena.
 Swing/JavaFX listeners, `PropertyChangeListener`, Spring's `ApplicationEvent` +
 `@EventListener`, `java.util.concurrent.Flow` (reactive streams).
 
+## Implementation
+
+- [`Inventory`](Inventory.java) -- the subject announcing restocks to subscribers.
+- [`StockListener`](StockListener.java) -- the listener interface.
+- [`EmailAlerts`](EmailAlerts.java) -- a concrete subscriber.
+
 ## Example test
 
 [`InventoryObserverTest`](../../../../../../test/java/com/bookshop/behavioral/observer/InventoryObserverTest.java)

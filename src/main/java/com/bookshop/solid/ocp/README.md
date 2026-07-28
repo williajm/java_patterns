@@ -23,8 +23,9 @@ every shipping deal the shop has ever offered.
 ## The fix
 
 [`ShippingQuotes`](ShippingQuotes.java) is *closed*: it quotes whatever [`ShippingRate`](ShippingRate.java)
-implementations it's given and is never edited again. The system is *open*: launching international
-delivery means adding one new class and registering it.
+implementations it's given -- [`StandardShipping`](StandardShipping.java) and
+[`ExpressShipping`](ExpressShipping.java) here -- and is never edited again. The system is *open*:
+launching international delivery means adding one new class and registering it.
 
 ## Benefits
 

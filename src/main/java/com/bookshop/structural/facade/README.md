@@ -31,6 +31,13 @@ genuinely special needs -- the facade adds a simple front door, it doesn't lock 
 `java.nio.file.Files` (facade over channels, charsets, attribute views), Spring's `JdbcTemplate`
 (facade over connection/statement/result-set handling), SLF4J's `LoggerFactory`.
 
+## Implementation
+
+- [`CheckoutFacade`](CheckoutFacade.java) -- the front door holding the one correct sequence.
+- [`InventoryService`](InventoryService.java), [`PaymentService`](PaymentService.java),
+  [`ShippingService`](ShippingService.java) -- the subsystems it orchestrates.
+- [`CheckoutSummary`](CheckoutSummary.java) -- the result type.
+
 ## Example test
 
 [`CheckoutFacadeTest`](../../../../../../test/java/com/bookshop/structural/facade/CheckoutFacadeTest.java)

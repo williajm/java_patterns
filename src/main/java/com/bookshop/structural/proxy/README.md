@@ -42,6 +42,13 @@ client wants the real subject's behaviour, just cheaper, later, or guarded.
 `java.lang.reflect.Proxy`, Spring AOP (`@Transactional`, `@Cacheable`), Hibernate lazy-loaded
 entities, gRPC/RMI client stubs.
 
+## Implementation
+
+- [`BookCatalog`](BookCatalog.java) -- the interface proxy and subject share.
+- [`RemoteBookCatalog`](RemoteBookCatalog.java) -- the real subject with the network round-trip.
+- [`CachingCatalogProxy`](CachingCatalogProxy.java) -- the proxy answering repeat lookups from
+  cache.
+
 ## Example test
 
 [`CachingCatalogProxyTest`](../../../../../../test/java/com/bookshop/structural/proxy/CachingCatalogProxyTest.java)
