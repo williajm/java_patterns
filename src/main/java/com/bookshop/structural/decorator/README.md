@@ -38,12 +38,12 @@ This is exactly how `java.io` works:
 
 ## Implementation
 
-- [`PricedOrder`](PricedOrder.java) -- the interface every layer shares.
-- [`BasicOrder`](BasicOrder.java) -- the plain order being wrapped.
-- [`OrderExtra`](OrderExtra.java) -- the abstract decorator holding the wrapped order.
-- [`GiftWrap`](GiftWrap.java), [`ExpressHandling`](ExpressHandling.java),
-  [`GreetingCard`](GreetingCard.java) -- the concrete extras.
+- [`PricedOrder`](PricedOrder.java.md) -- the interface every layer shares.
+- [`BasicOrder`](BasicOrder.java.md) -- the plain order being wrapped.
+- [`OrderExtra`](OrderExtra.java.md) -- the abstract decorator holding the wrapped order.
+- [`GiftWrap`](GiftWrap.java.md), [`ExpressHandling`](ExpressHandling.java.md),
+  [`GreetingCard`](GreetingCard.java.md) -- the concrete extras.
 
 ## Example test
 
-[`OrderExtrasTest`](../../../../../../test/java/com/bookshop/structural/decorator/OrderExtrasTest.java)
+[`OrderExtrasTest`](../../../../../../test/java/com/bookshop/structural/decorator/OrderExtrasTest.java.md)

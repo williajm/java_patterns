@@ -26,9 +26,9 @@ recompiles the till code.
 
 ## The fix
 
-Role-sized interfaces: [`Bookseller`](Bookseller.java), [`StockManager`](StockManager.java),
-[`Accountant`](Accountant.java). [`ShopManager`](ShopManager.java) genuinely does all three and
-implements all three; [`WeekendTemp`](WeekendTemp.java) implements exactly the one that's true.
+Role-sized interfaces: [`Bookseller`](Bookseller.java.md), [`StockManager`](StockManager.java.md),
+[`Accountant`](Accountant.java.md). [`ShopManager`](ShopManager.java.md) genuinely does all three and
+implements all three; [`WeekendTemp`](WeekendTemp.java.md) implements exactly the one that's true.
 
 ## Benefits
 
@@ -40,4 +40,4 @@ implements all three; [`WeekendTemp`](WeekendTemp.java) implements exactly the o
 
 ## Example test
 
-[`StaffRolesIspTest`](../../../../../../test/java/com/bookshop/solid/isp/StaffRolesIspTest.java)
+[`StaffRolesIspTest`](../../../../../../test/java/com/bookshop/solid/isp/StaffRolesIspTest.java.md)

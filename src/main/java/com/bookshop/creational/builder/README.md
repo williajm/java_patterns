@@ -40,8 +40,8 @@ Order order = Order.forCustomer(alice)
 
 ## Implementation
 
-[`Order`](Order.java) -- the immutable product, with its fluent `Builder` as a nested class.
+[`Order`](Order.java.md) -- the immutable product, with its fluent `Builder` as a nested class.
 
 ## Example test
 
-[`OrderBuilderTest`](../../../../../../test/java/com/bookshop/creational/builder/OrderBuilderTest.java)
+[`OrderBuilderTest`](../../../../../../test/java/com/bookshop/creational/builder/OrderBuilderTest.java.md)

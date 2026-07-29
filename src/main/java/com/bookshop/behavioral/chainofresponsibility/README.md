@@ -37,12 +37,12 @@ Servlet `Filter` chains, Spring Security's filter chain, Spring MVC interceptors
 
 ## Implementation
 
-- [`OrderCheck`](OrderCheck.java) -- the handler interface, including the chain assembly.
-- [`StockCheck`](StockCheck.java), [`AddressCheck`](AddressCheck.java),
-  [`FraudCheck`](FraudCheck.java) -- the concrete checks.
-- [`OrderRequest`](OrderRequest.java), [`ValidationResult`](ValidationResult.java) -- the request
+- [`OrderCheck`](OrderCheck.java.md) -- the handler interface, including the chain assembly.
+- [`StockCheck`](StockCheck.java.md), [`AddressCheck`](AddressCheck.java.md),
+  [`FraudCheck`](FraudCheck.java.md) -- the concrete checks.
+- [`OrderRequest`](OrderRequest.java.md), [`ValidationResult`](ValidationResult.java.md) -- the request
   and result types.
 
 ## Example test
 
-[`OrderValidationChainTest`](../../../../../../test/java/com/bookshop/behavioral/chainofresponsibility/OrderValidationChainTest.java)
+[`OrderValidationChainTest`](../../../../../../test/java/com/bookshop/behavioral/chainofresponsibility/OrderValidationChainTest.java.md)

@@ -38,10 +38,10 @@ Swing/JavaFX listeners, `PropertyChangeListener`, Spring's `ApplicationEvent` +
 
 ## Implementation
 
-- [`Inventory`](Inventory.java) -- the subject announcing restocks to subscribers.
-- [`StockListener`](StockListener.java) -- the listener interface.
-- [`EmailAlerts`](EmailAlerts.java) -- a concrete subscriber.
+- [`Inventory`](Inventory.java.md) -- the subject announcing restocks to subscribers.
+- [`StockListener`](StockListener.java.md) -- the listener interface.
+- [`EmailAlerts`](EmailAlerts.java.md) -- a concrete subscriber.
 
 ## Example test
 
-[`InventoryObserverTest`](../../../../../../test/java/com/bookshop/behavioral/observer/InventoryObserverTest.java)
+[`InventoryObserverTest`](../../../../../../test/java/com/bookshop/behavioral/observer/InventoryObserverTest.java.md)

@@ -39,10 +39,10 @@ methods, Spring's `AbstractApplicationContext.refresh()`.
 
 ## Implementation
 
-- [`SalesReport`](SalesReport.java) -- the abstract base with the `final` skeleton.
-- [`CsvSalesReport`](CsvSalesReport.java), [`HtmlSalesReport`](HtmlSalesReport.java) -- the formats
+- [`SalesReport`](SalesReport.java.md) -- the abstract base with the `final` skeleton.
+- [`CsvSalesReport`](CsvSalesReport.java.md), [`HtmlSalesReport`](HtmlSalesReport.java.md) -- the formats
   filling in the hooks.
 
 ## Example test
 
-[`SalesReportTest`](../../../../../../test/java/com/bookshop/behavioral/templatemethod/SalesReportTest.java)
+[`SalesReportTest`](../../../../../../test/java/com/bookshop/behavioral/templatemethod/SalesReportTest.java.md)

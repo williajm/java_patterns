@@ -21,10 +21,10 @@ runtime on a subtype it was promised would behave like a `Book`. Callers start a
 
 ## The fix
 
-Subtyping follows *behaviour*, not field overlap. [`PrintedBook`](PrintedBook.java) and
-[`Ebook`](Ebook.java) genuinely keep the [`Purchasable`](Purchasable.java) contract, so
-[`Till.totalOf`](Till.java) works on any mix of them with no guards.
-[`FreeSampleChapter`](FreeSampleChapter.java) simply *isn't* `Purchasable` -- the compiler stops it
+Subtyping follows *behaviour*, not field overlap. [`PrintedBook`](PrintedBook.java.md) and
+[`Ebook`](Ebook.java.md) genuinely keep the [`Purchasable`](Purchasable.java.md) contract, so
+[`Till.totalOf`](Till.java.md) works on any mix of them with no guards.
+[`FreeSampleChapter`](FreeSampleChapter.java.md) simply *isn't* `Purchasable` -- the compiler stops it
 reaching the till, instead of an exception stopping the sale.
 
 ## Benefits
@@ -37,4 +37,4 @@ reaching the till, instead of an exception stopping the sale.
 
 ## Example test
 
-[`TillLspTest`](../../../../../../test/java/com/bookshop/solid/lsp/TillLspTest.java)
+[`TillLspTest`](../../../../../../test/java/com/bookshop/solid/lsp/TillLspTest.java.md)

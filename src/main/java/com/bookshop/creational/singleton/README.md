@@ -40,8 +40,8 @@ default bean scope (conceptually).
 
 ## Implementation
 
-[`ShopConfig`](ShopConfig.java) -- the enum-idiom singleton.
+[`ShopConfig`](ShopConfig.java.md) -- the enum-idiom singleton.
 
 ## Example test
 
-[`ShopConfigTest`](../../../../../../test/java/com/bookshop/creational/singleton/ShopConfigTest.java)
+[`ShopConfigTest`](../../../../../../test/java/com/bookshop/creational/singleton/ShopConfigTest.java.md)
