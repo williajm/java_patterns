@@ -1,9 +1,9 @@
-package com.bookshop.creational.factorymethod;
+package com.bookshop.creational.simplefactory;
 
 import java.math.BigDecimal;
 
 /**
- * The factory method: the only place in the codebase that knows which concrete
+ * The simple factory: the only place in the codebase that knows which concrete
  * processor class backs each {@link PaymentMethod}.
  */
 public final class PaymentProcessors {

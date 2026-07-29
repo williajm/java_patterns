@@ -3,7 +3,13 @@ package com.bookshop.behavioral.templatemethod;
 import com.bookshop.domain.Book;
 import java.math.BigDecimal;
 
-/** HTML variant: different formatting, identical structure and totalling logic. */
+/**
+ * HTML variant: different formatting, identical structure and totalling logic.
+ *
+ * <p>Deliberately simplified: real HTML output must escape {@code < > &} in field
+ * values -- use a templating library for that. The lesson here is the Template Method
+ * shape, not HTML generation.
+ */
 public class HtmlSalesReport extends SalesReport {
 
     @Override

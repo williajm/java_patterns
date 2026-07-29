@@ -1,4 +1,4 @@
-package com.bookshop.creational.factorymethod;
+package com.bookshop.creational.simplefactory;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
@@ -7,7 +7,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 
-@DisplayName("Factory Method -- checkout never touches a concrete processor class")
+@DisplayName("Simple Factory -- checkout never touches a concrete processor class")
 class PaymentProcessorsTest {
 
     @ParameterizedTest(name = "{0} -> handled by the {1} provider")

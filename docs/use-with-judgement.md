@@ -12,7 +12,7 @@ The benefit column in this repo's tables is real, but so is the invoice:
 | Tool | Solves | Costs when the problem isn't there |
 |---|---|---|
 | Builder | Many optional fields | Fifty lines of ceremony for a two-field class -- a constructor was clearer |
-| Factory Method | Callers coupled to concrete types | An indirection layer over a single `new` that never varies |
+| Simple Factory | Callers coupled to concrete types | An indirection layer over a single `new` that never varies |
 | Strategy | Multiple interchangeable algorithms | An interface, a context, and one lonely implementation -- an `if` was clearer |
 | Interfaces everywhere | Multiple implementations / substitution in tests | `BookService` + `BookServiceImpl` pairs that only ever have one member |
 | SRP | Unrelated reasons-to-change tangled together | Logic shattered into confetti -- ten two-line classes nobody can follow |

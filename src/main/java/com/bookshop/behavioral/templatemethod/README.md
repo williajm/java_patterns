@@ -25,6 +25,10 @@ String html = new HtmlSalesReport().generate(sales); // different steps
   never *whether the footer comes last*.
 - **Adding a format is trivial** -- implement three small methods; the hard part is inherited.
 
+One caveat so nobody copies these as serializers: the formatters are deliberately minimal. Real
+CSV needs field quoting (RFC 4180) and real HTML needs escaping -- both jobs for a library. The
+lesson here is the *skeleton*, not the formats.
+
 ## A note on modern practice
 
 When the base class would have only one hook, prefer passing a lambda (Strategy) instead of

@@ -20,7 +20,7 @@ Every pattern has:
 | Category | Pattern | Bookshop example | Key benefit |
 |---|---|---|---|
 | Creational | [Builder](src/main/java/com/bookshop/creational/builder/README.md) | Assembling an `Order` with optional gift message, promo code, express delivery | Readable construction of immutable objects; no telescoping constructors |
-| Creational | [Factory Method](src/main/java/com/bookshop/creational/factorymethod/README.md) | Creating card/PayPal/gift-card processors from a `PaymentMethod` | Callers never couple to concrete classes; new methods touch one place |
+| Creational | [Simple Factory](src/main/java/com/bookshop/creational/simplefactory/README.md) | Creating card/PayPal/gift-card processors from a `PaymentMethod` | Callers never couple to concrete classes; a new method is one compiler-checked change |
 | Creational | [Singleton](src/main/java/com/bookshop/creational/singleton/README.md) | Shop-wide config and feature flags via the enum idiom | Guaranteed single shared instance -- with an honest "prefer DI" caveat |
 | Structural | [Adapter](src/main/java/com/bookshop/structural/adapter/README.md) | Wrapping a legacy pence-and-status-codes payment gateway behind a clean interface | Incompatible APIs cooperate; the ugliness is quarantined in one class |
 | Structural | [Decorator](src/main/java/com/bookshop/structural/decorator/README.md) | Stacking gift wrap, express handling and greeting card onto an order | Combine extras at runtime without 2^n subclasses |
@@ -67,17 +67,22 @@ mvn verify   # lints (Checkstyle) and runs every pattern's tests
 
 ## What's deliberately left out -- and why
 
-Half the Gang of Four catalogue rarely appears in modern application code. Excluded on purpose:
+This is a curated list, not a complete catalogue: the bar for inclusion is "working Java
+developers hand-write this regularly". The rest of the Gang of Four is left out as a scope
+choice -- these patterns are real and still appear, just not often enough in ordinary application
+code to earn a chapter here:
 
-- **Command** -- its niche (tasks as objects) is covered by `Runnable` and lambdas; hand-rolled
-  undo stacks are rare.
+- **Command** -- when the need is simply "a task as an object", `Runnable` and lambdas usually
+  carry it; the full pattern (queues, undo stacks, audit logs of operations) is genuinely useful
+  but comparatively rare.
 - **State** -- real projects usually reach for an enum + switch or a state-machine library rather
   than the class-per-state shape.
 - **Composite** -- common *inside* UI/tree libraries, rarely hand-written in application code.
 - **Iterator** -- absorbed into the language: `Iterable` and for-each.
 - **Abstract Factory, Prototype, Bridge, Flyweight, Visitor, Mediator, Memento, Interpreter** --
-  superseded by dependency injection, enums and lambdas, or simply too rare to earn a place in a
-  "patterns you'll actually use" list.
+  each has its niche (a DI container does much of Abstract Factory's everyday job; Visitor still
+  shines in compilers and AST tooling), but in typical application code they're rare enough that a
+  focused list serves you better than a complete one.
 
 If you're deciding whether to use a pattern at all: the tests here show the *problem* each pattern
 earns its keep on. No matching problem, no pattern -- the simplest code that works wins. The full
