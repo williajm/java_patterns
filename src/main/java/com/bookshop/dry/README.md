@@ -25,8 +25,8 @@ right in others.
 
 ## The fix
 
-[`Vat`](Vat.java) is the one authoritative home of the VAT rule.
-[`CustomerReceipt`](CustomerReceipt.java) and [`SupplierInvoice`](SupplierInvoice.java) consume it
+[`Vat`](Vat.java.md) is the one authoritative home of the VAT rule.
+[`CustomerReceipt`](CustomerReceipt.java.md) and [`SupplierInvoice`](SupplierInvoice.java.md) consume it
 and contain no tax knowledge of their own -- they *cannot* drift apart.
 
 ## Benefits
@@ -47,4 +47,4 @@ when the shape of the real abstraction is visible. See
 
 ## Example test
 
-[`VatDryTest`](../../../../../test/java/com/bookshop/dry/VatDryTest.java)
+[`VatDryTest`](../../../../../test/java/com/bookshop/dry/VatDryTest.java.md)

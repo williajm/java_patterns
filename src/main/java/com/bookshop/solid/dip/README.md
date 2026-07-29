@@ -21,10 +21,10 @@ replaceable.
 
 ## The fix
 
-[`OrderService`](OrderService.java) depends on two abstractions it owns --
-[`PaymentGateway`](PaymentGateway.java) and [`OrderRepository`](OrderRepository.java) -- and
-receives implementations through its constructor, returning a [`PlacedOrder`](PlacedOrder.java).
-Concrete details like [`InMemoryOrderRepository`](InMemoryOrderRepository.java) implement the
+[`OrderService`](OrderService.java.md) depends on two abstractions it owns --
+[`PaymentGateway`](PaymentGateway.java.md) and [`OrderRepository`](OrderRepository.java.md) -- and
+receives implementations through its constructor, returning a [`PlacedOrder`](PlacedOrder.java.md).
+Concrete details like [`InMemoryOrderRepository`](InMemoryOrderRepository.java.md) implement the
 interfaces at the edge.
 This inversion is exactly what a DI container (Spring) automates -- but the principle is just
 constructors and interfaces, no framework required.
@@ -40,4 +40,4 @@ constructors and interfaces, no framework required.
 
 ## Example test
 
-[`OrderServiceDipTest`](../../../../../../test/java/com/bookshop/solid/dip/OrderServiceDipTest.java)
+[`OrderServiceDipTest`](../../../../../../test/java/com/bookshop/solid/dip/OrderServiceDipTest.java.md)

@@ -36,7 +36,7 @@ business rule is unfindable and unsearchable; when "free shipping over GBP 25" b
 the 25.00s get updated (see [copy-paste programming](#3-copy-paste-programming)); `status == 3`
 invites off-by-one bugs no compiler can catch. **The counter:** named constants
 (`FREE_SHIPPING_THRESHOLD`) and enums --
-[`PaymentMethod`](../src/main/java/com/bookshop/creational/factorymethod/PaymentMethod.java) makes
+[`PaymentMethod`](../src/main/java/com/bookshop/creational/factorymethod/PaymentMethod.java.md) makes
 invalid payment types unrepresentable, and the compiler checks every `switch` over it.
 
 ## 3. Copy-paste programming

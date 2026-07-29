@@ -35,10 +35,10 @@ how the pattern usually appears in modern Java (`Comparator` being the canonical
 
 ## Implementation
 
-- [`DiscountStrategy`](DiscountStrategy.java) -- the strategy interface, a `@FunctionalInterface`.
-- [`Discounts`](Discounts.java) -- the ready-made pricing rules.
-- [`PriceCalculator`](PriceCalculator.java) -- the context configured with a rule.
+- [`DiscountStrategy`](DiscountStrategy.java.md) -- the strategy interface, a `@FunctionalInterface`.
+- [`Discounts`](Discounts.java.md) -- the ready-made pricing rules.
+- [`PriceCalculator`](PriceCalculator.java.md) -- the context configured with a rule.
 
 ## Example test
 
-[`PriceCalculatorTest`](../../../../../../test/java/com/bookshop/behavioral/strategy/PriceCalculatorTest.java)
+[`PriceCalculatorTest`](../../../../../../test/java/com/bookshop/behavioral/strategy/PriceCalculatorTest.java.md)

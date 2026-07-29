@@ -44,11 +44,11 @@ entities, gRPC/RMI client stubs.
 
 ## Implementation
 
-- [`BookCatalog`](BookCatalog.java) -- the interface proxy and subject share.
-- [`RemoteBookCatalog`](RemoteBookCatalog.java) -- the real subject with the network round-trip.
-- [`CachingCatalogProxy`](CachingCatalogProxy.java) -- the proxy answering repeat lookups from
+- [`BookCatalog`](BookCatalog.java.md) -- the interface proxy and subject share.
+- [`RemoteBookCatalog`](RemoteBookCatalog.java.md) -- the real subject with the network round-trip.
+- [`CachingCatalogProxy`](CachingCatalogProxy.java.md) -- the proxy answering repeat lookups from
   cache.
 
 ## Example test
 
-[`CachingCatalogProxyTest`](../../../../../../test/java/com/bookshop/structural/proxy/CachingCatalogProxyTest.java)
+[`CachingCatalogProxyTest`](../../../../../../test/java/com/bookshop/structural/proxy/CachingCatalogProxyTest.java.md)

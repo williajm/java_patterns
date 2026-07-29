@@ -22,9 +22,9 @@ every shipping deal the shop has ever offered.
 
 ## The fix
 
-[`ShippingQuotes`](ShippingQuotes.java) is *closed*: it quotes whatever [`ShippingRate`](ShippingRate.java)
-implementations it's given -- [`StandardShipping`](StandardShipping.java) and
-[`ExpressShipping`](ExpressShipping.java) here -- and is never edited again. The system is *open*:
+[`ShippingQuotes`](ShippingQuotes.java.md) is *closed*: it quotes whatever [`ShippingRate`](ShippingRate.java.md)
+implementations it's given -- [`StandardShipping`](StandardShipping.java.md) and
+[`ExpressShipping`](ExpressShipping.java.md) here -- and is never edited again. The system is *open*:
 launching international delivery means adding one new class and registering it.
 
 ## Benefits
@@ -44,4 +44,4 @@ Strategy-shaped extension points.
 
 ## Example test
 
-[`ShippingQuotesOcpTest`](../../../../../../test/java/com/bookshop/solid/ocp/ShippingQuotesOcpTest.java)
+[`ShippingQuotesOcpTest`](../../../../../../test/java/com/bookshop/solid/ocp/ShippingQuotesOcpTest.java.md)

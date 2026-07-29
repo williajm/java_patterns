@@ -33,11 +33,11 @@ genuinely special needs -- the facade adds a simple front door, it doesn't lock 
 
 ## Implementation
 
-- [`CheckoutFacade`](CheckoutFacade.java) -- the front door holding the one correct sequence.
-- [`InventoryService`](InventoryService.java), [`PaymentService`](PaymentService.java),
-  [`ShippingService`](ShippingService.java) -- the subsystems it orchestrates.
-- [`CheckoutSummary`](CheckoutSummary.java) -- the result type.
+- [`CheckoutFacade`](CheckoutFacade.java.md) -- the front door holding the one correct sequence.
+- [`InventoryService`](InventoryService.java.md), [`PaymentService`](PaymentService.java.md),
+  [`ShippingService`](ShippingService.java.md) -- the subsystems it orchestrates.
+- [`CheckoutSummary`](CheckoutSummary.java.md) -- the result type.
 
 ## Example test
 
-[`CheckoutFacadeTest`](../../../../../../test/java/com/bookshop/structural/facade/CheckoutFacadeTest.java)
+[`CheckoutFacadeTest`](../../../../../../test/java/com/bookshop/structural/facade/CheckoutFacadeTest.java.md)

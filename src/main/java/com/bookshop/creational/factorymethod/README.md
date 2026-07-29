@@ -36,12 +36,12 @@ an interface. (The GoF "subclass overrides the creator" variant survives mostly 
 
 ## Implementation
 
-- [`PaymentProcessors`](PaymentProcessors.java) -- the factory; the concrete processors are its
+- [`PaymentProcessors`](PaymentProcessors.java.md) -- the factory; the concrete processors are its
   `private` nested classes.
-- [`PaymentProcessor`](PaymentProcessor.java) -- the interface callers depend on.
-- [`PaymentMethod`](PaymentMethod.java) -- the enum naming what callers can ask for.
-- [`PaymentReceipt`](PaymentReceipt.java) -- the result type.
+- [`PaymentProcessor`](PaymentProcessor.java.md) -- the interface callers depend on.
+- [`PaymentMethod`](PaymentMethod.java.md) -- the enum naming what callers can ask for.
+- [`PaymentReceipt`](PaymentReceipt.java.md) -- the result type.
 
 ## Example test
 
-[`PaymentProcessorsTest`](../../../../../../test/java/com/bookshop/creational/factorymethod/PaymentProcessorsTest.java)
+[`PaymentProcessorsTest`](../../../../../../test/java/com/bookshop/creational/factorymethod/PaymentProcessorsTest.java.md)

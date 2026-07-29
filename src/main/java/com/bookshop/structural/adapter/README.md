@@ -34,12 +34,12 @@ PaymentResult result = payments.charge(alice, new BigDecimal("19.99")); // pound
 
 ## Implementation
 
-- [`CardPayments`](CardPayments.java) -- the clean interface checkout is written against.
-- [`LegacyPaymentGateway`](LegacyPaymentGateway.java) -- the frozen third-party API with pence and
+- [`CardPayments`](CardPayments.java.md) -- the clean interface checkout is written against.
+- [`LegacyPaymentGateway`](LegacyPaymentGateway.java.md) -- the frozen third-party API with pence and
   status codes.
-- [`LegacyGatewayAdapter`](LegacyGatewayAdapter.java) -- the adapter translating between them.
-- [`PaymentResult`](PaymentResult.java) -- the meaningful result type.
+- [`LegacyGatewayAdapter`](LegacyGatewayAdapter.java.md) -- the adapter translating between them.
+- [`PaymentResult`](PaymentResult.java.md) -- the meaningful result type.
 
 ## Example test
 
-[`LegacyGatewayAdapterTest`](../../../../../../test/java/com/bookshop/structural/adapter/LegacyGatewayAdapterTest.java)
+[`LegacyGatewayAdapterTest`](../../../../../../test/java/com/bookshop/structural/adapter/LegacyGatewayAdapterTest.java.md)
