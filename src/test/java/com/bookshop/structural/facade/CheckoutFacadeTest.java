@@ -19,13 +19,26 @@ class CheckoutFacadeTest {
             new BigDecimal("32.50"));
     private final Customer alice = new Customer("c-1", "Alice", "alice@example.com", 1);
 
+    /** Records every charge so tests can assert what the facade did -- or didn't -- ask for. */
+    private static class RecordingPaymentService extends PaymentService {
+        private int chargesAttempted;
+
+        @Override
+        public String charge(Customer customer, BigDecimal amount) {
+            chargesAttempted++;
+            return super.charge(customer, amount);
+        }
+    }
+
     private InventoryService inventory;
+    private RecordingPaymentService payments;
     private CheckoutFacade checkout;
 
     @BeforeEach
     void setUp() {
         inventory = new InventoryService();
-        checkout = new CheckoutFacade(inventory, new PaymentService(), new ShippingService());
+        payments = new RecordingPaymentService();
+        checkout = new CheckoutFacade(inventory, payments, new ShippingService());
     }
 
     @Test
@@ -46,6 +59,8 @@ class CheckoutFacadeTest {
     void outOfStockStopsTheFlowBeforePayment() {
         assertThrows(IllegalStateException.class,
                 () -> checkout.checkout(alice, List.of(book), "1 High Street"));
+
+        assertEquals(0, payments.chargesAttempted, "payment must never be attempted without stock");
         assertEquals(0, inventory.stockLevel(book));
     }
 }

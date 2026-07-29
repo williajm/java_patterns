@@ -28,7 +28,10 @@ This is the servlet-filter / middleware shape: the pipeline is *configuration*, 
 - **Short-circuiting for free** -- a rejection stops the chain; later (possibly expensive) checks
   never run.
 - **Separation of *what checks exist* from *which run*** -- different channels (web, phone, trade)
-  can assemble different chains from the same parts.
+  can each assemble their own chain from the same check *classes*. (One honest limitation of the
+  linked-handler shape: each handler *instance* stores its successor, so it belongs to one chain
+  at a time -- give each chain its own instances. An immutable list-based pipeline avoids this at
+  the cost of a less canonical shape.)
 
 ## Seen in the wild
 

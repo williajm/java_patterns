@@ -2,8 +2,10 @@ package com.bookshop.solid.ocp;
 
 import java.math.BigDecimal;
 
-/** Next-day courier: flat 7.50. */
+/** Next-day courier: flat rate, never free. */
 public class ExpressShipping implements ShippingRate {
+
+    static final BigDecimal EXPRESS_COST = new BigDecimal("7.50");
 
     @Override
     public String name() {
@@ -12,6 +14,6 @@ public class ExpressShipping implements ShippingRate {
 
     @Override
     public BigDecimal costFor(BigDecimal orderTotal) {
-        return new BigDecimal("7.50");
+        return EXPRESS_COST;
     }
 }

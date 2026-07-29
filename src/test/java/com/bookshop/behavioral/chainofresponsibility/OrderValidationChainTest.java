@@ -56,6 +56,18 @@ class OrderValidationChainTest {
     }
 
     @Test
+    @DisplayName("relinking the same checks into a shorter chain drops the old tail")
+    void relinkedShorterChainHasNoStaleTail() {
+        StockCheck stock = new StockCheck(Set.of(rareBook.isbn()));
+        OrderCheck.chainOf(List.of(stock, new FraudCheck()));
+        OrderRequest fraudWouldReject = new OrderRequest(newBob, List.of(rareBook), "1 High Street");
+
+        OrderCheck stockOnly = OrderCheck.chainOf(List.of(stock));
+
+        assertTrue(stockOnly.validate(fraudWouldReject).valid());
+    }
+
+    @Test
     @DisplayName("each check is a small unit, testable entirely on its own")
     void checksAreIndependentlyTestable() {
         ValidationResult result = new FraudCheck()

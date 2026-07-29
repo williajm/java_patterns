@@ -1,4 +1,4 @@
-package com.bookshop.creational.factorymethod;
+package com.bookshop.creational.simplefactory;
 
 import java.math.BigDecimal;
 

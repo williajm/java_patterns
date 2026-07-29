@@ -34,9 +34,10 @@ if (status == 3) { refund(order); }                                  // 3 means.
 **How it happens:** the value was obvious to whoever typed it, that afternoon. **The damage:** the
 business rule is unfindable and unsearchable; when "free shipping over GBP 25" becomes GBP 30, some of
 the 25.00s get updated (see [copy-paste programming](#3-copy-paste-programming)); `status == 3`
-invites off-by-one bugs no compiler can catch. **The counter:** named constants
-(`FREE_SHIPPING_THRESHOLD`) and enums --
-[`PaymentMethod`](../src/main/java/com/bookshop/creational/factorymethod/PaymentMethod.java.md) makes
+invites off-by-one bugs no compiler can catch. **The counter:** named constants --
+[`StandardShipping`](../src/main/java/com/bookshop/solid/ocp/StandardShipping.java.md)'s
+`FREE_SHIPPING_THRESHOLD` names exactly this rule -- and enums --
+[`PaymentMethod`](../src/main/java/com/bookshop/creational/simplefactory/PaymentMethod.java.md) makes
 invalid payment types unrepresentable, and the compiler checks every `switch` over it.
 
 ## 3. Copy-paste programming
